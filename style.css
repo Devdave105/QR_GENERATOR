@@ -215,3 +215,92 @@ button:disabled {
         max-width: 800px;
     }
 }
+
+
+/* Instructions Section */
+.instructions-section {
+    background-color: #1e1e1e;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.instructions-toggle {
+    width: 100%;
+    background: none;
+    border: none;
+    text-align: left;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.instructions-toggle h2 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.toggle-indicator {
+    font-size: 1.75rem;
+    font-weight: 300;
+    color: #888888;
+    transition: transform 0.3s ease;
+}
+
+.instructions-content {
+    margin-top: 1.5rem;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+.instructions-content ol {
+    padding-left: 1.5rem;
+    margin: 1rem 0;
+}
+
+.instructions-content li {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+.demo-images {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.demo-images img {
+    width: 100%;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+}
+
+.tip {
+    font-size: 0.9375rem;
+    color: #aaaaaa;
+    font-style: italic;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+/* Open state */
+.instructions-toggle[aria-expanded="true"] .toggle-indicator {
+    transform: rotate(45deg);
+}
+
+.instructions-toggle[aria-expanded="true"] + .instructions-content {
+    max-height: 1000px; /* Large enough for content */
+}
+
+/* Tablet & Desktop: Side-by-side images */
+@media (min-width: 768px) {
+    .demo-images {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

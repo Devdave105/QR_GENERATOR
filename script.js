@@ -160,3 +160,16 @@ clearBtn.addEventListener('click', () => {
 
 // Initial generate if content exists
 if (contentInput.value) generateQR();
+
+
+// Collapsible Instructions Section
+const instructionsToggle = document.querySelector('.instructions-toggle');
+const instructionsContent = document.querySelector('.instructions-content');
+const toggleIndicator = document.querySelector('.toggle-indicator');
+
+if (instructionsToggle) {
+    instructionsToggle.addEventListener('click', () => {
+        const expanded = instructionsToggle.getAttribute('aria-expanded') === 'true';
+        instructionsToggle.setAttribute('aria-expanded', !expanded);
+    });
+}
