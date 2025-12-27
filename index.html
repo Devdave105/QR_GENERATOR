@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Tool - Professional QR Code Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <h1>QR Tool</h1>
+            <p>Generate professional QR codes for your needs</p>
+        </header>
+
+        <section class="generator-section">
+            <form id="qr-form">
+                <label for="type">Select Type</label>
+                <select id="type">
+                    <option value="url">Website URL</option>
+                    <option value="text">Text</option>
+                    <option value="email">Email</option>
+                    <option value="phone">Phone Number</option>
+                </select>
+
+                <label for="content">Enter Content</label>
+                <input type="text" id="content" placeholder="Enter your content here">
+
+                <div class="buttons">
+                    <button type="button" id="clear-btn">Clear</button>
+                </div>
+            </form>
+
+            <div class="qr-container">
+                <div id="qr-code"></div>
+                <div id="loading" class="loading">Generating...</div>
+                <p id="error" class="error"></p>
+            </div>
+
+            <button id="download-btn" disabled>Download PNG</button>
+        </section>
+
+        <section class="premium-section">
+            <h2>Go Premium</h2>
+            <p>Remove watermark, get high-quality downloads, and commercial usage rights for just $10 (one-time payment).</p>
+            <button id="premium-btn">Pay $10 Now</button>
+            <p id="premium-status"></p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>QR Tool - Professional QR Code Generator</p>
+        <p>Built by David Akpan</p>
+        <p>2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
